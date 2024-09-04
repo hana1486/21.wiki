@@ -1,6 +1,7 @@
 ## 0. github Markdown Code
 
 1. Headers (제목)
+
 #을 사용, #의 개수에 따라 제목의 크기가 결정
 # 제목 1
 
