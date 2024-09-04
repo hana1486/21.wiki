@@ -10,8 +10,7 @@
 
 ```python
 print("Hello")
-`python
-print("ho")`
+```
 
 
 
