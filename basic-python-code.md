@@ -1,14 +1,14 @@
 # 0. github Markdown Code
 
-## 1. Headers (제목): #
+### 1. Headers (제목): #
 
 #의 개수에 따라 제목의 크기가 결정 #-######(1-6개)
 
-## 2. Lists (목록): -, *, + 
+### 2. Lists (목록): -, *, + 
 
 순서가 있는 목록은 1. 2. 3.
 
-## 3. Code Block (코드 블록)
+### 3. Code Block (코드 블록)
 
 `코드`(한 줄), 여러 줄인 경우는 세 번 작성 후 python 입력
 
@@ -16,31 +16,31 @@
 print("Hello")
 ```
 
-## 4. Emphasis (강조)
+### 4. Emphasis (강조)
 
 기울임: '*' or '_' (예) *기울임*, _기울임_
 굵게: '**' or '__' (예) **굵게**, __굵게__
 취소선: '~~' (예) ~~취소선~~
 
-## 5. Links (링크)
+### 5. Links (링크)
 
 `[텍스트](URL)` (예) [텍스트](github.com/hana1486)
 
-## 6. Images (이미지)
+### 6. Images (이미지)
 
 `![대체 텍스트](이미지 URL)`
 
 (예) [강아지](https://health.chosun.com/site/data/img_dir/2024/02/20/2024022002560_0.jpg)
 
-## 7. Blockquotes (인용문): `>`
+### 7. Blockquotes (인용문): `>`
 
 > 인용
 
-## 8. Horizontal Rules (수평선): `--- or *** or ___`
+### 8. Horizontal Rules (수평선): `--- or *** or ___`
 
 ---
 
-## 
+### 
 
 
 
