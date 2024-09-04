@@ -1,3 +1,18 @@
-## 1. function
+## 0. github Markdown Code
 
-def
+1. Headers (제목)
+#을 사용, #의 개수에 따라 제목의 크기가 결정
+# 제목 1
+
+
+
+## 1. Basic
+
+Type
+1) int: 정수
+
+10 # 10진수
+0b10 # 2진수 bit
+0o10 # 8진수 octo
+0x10 # 16진수 hexadecimal
+
