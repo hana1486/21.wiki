@@ -24,10 +24,20 @@ print("Hello")
 
 ## 5. Links (링크)
 
-`[텍스트](URL)` (예) [텍스트](URL)
+`[텍스트](URL)` (예) [텍스트](github.com/hana1486)
+
+## 6. Images (이미지)
+
+`![대체 텍스트](이미지 URL)`
+
+(예) [강아지](https://health.chosun.com/site/data/img_dir/2024/02/20/2024022002560_0.jpg)
 
 
 
+
+
+338450
+270760-20만원
 
 
 ### 1. Basic
