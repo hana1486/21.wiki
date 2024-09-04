@@ -1,12 +1,12 @@
-### 0. github Markdown Code
+# 0. github Markdown Code
 
-1. Headers (제목): #
+## 1. Headers (제목): #
 
 #의 개수에 따라 제목의 크기가 결정 #-######(1-6개)
 
-2. Lists (목록): -, *, + (순서가 있는 목록은 1. 2. 3. ...)
+## 2. Lists (목록): -, *, + (순서가 있는 목록은 1. 2. 3. ...)
 
-3. Code Block (코드 블록): `코드`(한 줄), 여러 줄인 경우는 세 번 작성 후 python 입력
+## 3. Code Block (코드 블록): `코드`(한 줄), 여러 줄인 경우는 세 번 작성 후 python 입력
 
 ```python
 print("Hello")
