@@ -57,7 +57,50 @@ print("Hello")
 ### 12. 특수문자
 
 &copy; : `&copy;`
+
 &deg; : `&deg;`
+
+&times; : `&times;`
+
+&divide; : `&divide;`
+
+&ne; : `&ne;`
+
+&lt; : `&lt;`
+
+&gt; : `&gt;`
+
+&le; : `&le;`
+
+&ge; : `&ge;`
+
+&larr; : `&larr;`
+
+&rarr; : `&rarr;`
+
+&uarr; : `&uarr;`
+
+&darr; : `&darr;`
+
+&harr; : `&harr;`
+
+&crarr; : `&crarr;`
+
+&middot; : `&middot;`
+
+&bull; : `&bull;`
+
+&sup2; : `&sup2;`
+
+&sup3; : `&sup3;`
+
+&frac12; : `&frac12;`
+
+&frac14; : `&frac14;`
+
+&frac34; : `&frac34;`
+
+
 
 
 
