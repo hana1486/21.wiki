@@ -110,6 +110,54 @@ print("Hello")
 🙌 `:raised_hands:`
 👌 `:ok_hand:`
 🙏 `:pray:`
+✌️  `:v:`
+
+👆 `:point_up2:`
+👇 `:point_down:`
+👉 `:point_right:`
+👈 `:point_left:`
+
+🍎 `:apple:`
+🍌 `:banana:`
+🍉 `:watermelon:`
+🍕 `:pizza:`
+🍔 `:hamburger:`
+🍟 `:fries:`
+
+🌻 `:sunflower:`
+🌹 `:rose:`
+🌺 `:hibiscus:`
+🔥 `:fire:`
+🌊 `:ocean:`
+🌈 `:rainbow:`
+
+⚽ `:soccer:`
+🏀 `:basketball:`
+⚾ `:baseball:`
+⛳ `:golf:`
+🥊 `:boxing_glove:`
+
+💻 `:computer:`
+📱 `:iphone:`
+⌚ `:watch:`
+📷 `:camera:`
+🚗 `:car:`
+✈️ `:airplane:`
+
+💡 `:bulb:`
+📖 `:book:`
+🔒 `:lock:`
+🔑 `:key:`
+✂️ `:scissors:`
+🏆 `:trophy:`
+
+💰 `:moneybag:`
+🤑 `:money_mouth_face:`
+✨ `:sparkles:`
+⚡ `:zap:`
+🔔 `:bell:`
+⌛ `:hourglass:`
+🔍 `:mag:`
 
 
 
