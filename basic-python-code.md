@@ -57,6 +57,8 @@ print("Hello")
 ### 12. 특수문자
 
 &copy; : `&copy;`
+&deg; : `&deg;`
+
 
 
 
