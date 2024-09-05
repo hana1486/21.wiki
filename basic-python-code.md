@@ -143,6 +143,7 @@ print("Hello")
 📷 `:camera:`
 🚗 `:car:`
 ✈️ `:airplane:`
+🚀 `:rocket:`
 
 💡 `:bulb:`
 📖 `:book:`
@@ -159,8 +160,18 @@ print("Hello")
 ⌛ `:hourglass:`
 🔍 `:mag:`
 
+🇰🇷 `:kr:`
+🇺🇸 `:us:`
+🇯🇵 `:jp:`
+🇨🇳 `:cn:`
+🇫🇷 `:fr:`
+🇩🇪 `:de:`
 
+### 14. 링크 안에 이미지 삽입
 
+`[![Alt 텍스트](이미지 URL)](링크 URL)`
+
+[![GitHub Logo](https://github.com/images/logo.png)](https://github.com)
 
 
 
