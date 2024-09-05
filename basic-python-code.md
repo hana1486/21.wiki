@@ -81,6 +81,39 @@ print("Hello")
 &frac14; : `&frac14;`
 &frac34; : `&frac34;`
 
+### 13. Emoji (이모지)
+
+😄 `:smile:`
+😀 `:grinning:`
+😆 `:laughing:`
+😊 `:blush:`
+😎 `:sunglasses:`
+🤔 `:thinking:`
+
+😉 `:wink:`
+😐 `:neutral face:`
+😂 `:joy:`
+😢 `:cry:`
+😭 `:sob:`
+😍 `:heart_eyes:`
+
+🐶 `:dog:`
+🐕 `:dog2:`
+🐱 `:cat:`
+🐈 `:cat2:`
+🐧 `:penguin:`
+🦄 `:unicorn:`
+
+👍 `:+1:`
+👏 `:clap:`
+👋 `:wave:`
+🙌 `:raised_hands:`
+👌 `:ok_hand:`
+🙏 `:pray:`
+
+
+
+
 
 
 
