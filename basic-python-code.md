@@ -173,9 +173,23 @@ print("Hello")
 
 [![GitHub Logo](https://github.com/images/logo.png)](https://github.com)
 
+### 15. 링크 주소를 적으면 자동으로 링크 생성
 
+https://github.com/hana1486
 
+### 16. Details (접기 기능)
 
+<details>
+  <summary>여기를 클릭하세요</summary>
+  숨겨진 내용입니다.
+</details>
+
+```
+<details>
+  <summary>여기를 클릭하세요</summary>
+  숨겨진 내용입니다.
+</details>
+```
 
 
 
