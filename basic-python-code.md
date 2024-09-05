@@ -191,6 +191,28 @@ https://github.com/hana1486
 </details>
 ```
 
+### 17. 링크 내부에 강조 사용
+
+[**강조된 링크**](https://github.com/hana1486)
+
+`[**강조된 링크**](https://github.com/hana1486)`
+
+### 18. Mentions: @
+
+'@username'
+
+### 19. Reference Links
+
+이것은 [참조 링크][1]입니다.
+
+[1]: https://github.com "GitHub"
+
+```
+이것은 [참조 링크][1]입니다.
+
+[1]: https://github.com "GitHub"
+```
+
 
 
 
